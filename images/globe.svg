@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="globeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E3A8A;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0A2463;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E3A8A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Globe sphere -->
+  <circle cx="200" cy="200" r="150" fill="url(#globeGrad)" opacity="0.9"/>
+  
+  <!-- Latitude lines -->
+  <g stroke="#D4AF37" stroke-width="1.5" fill="none" opacity="0.5">
+    <ellipse cx="200" cy="200" rx="150" ry="30"/>
+    <ellipse cx="200" cy="200" rx="150" ry="60"/>
+    <ellipse cx="200" cy="200" rx="150" ry="90"/>
+    <ellipse cx="200" cy="200" rx="150" ry="120"/>
+  </g>
+  
+  <!-- Longitude lines -->
+  <g stroke="#D4AF37" stroke-width="1.5" fill="none" opacity="0.5">
+    <ellipse cx="200" cy="200" rx="30" ry="150"/>
+    <ellipse cx="200" cy="200" rx="60" ry="150"/>
+    <ellipse cx="200" cy="200" rx="90" ry="150"/>
+    <ellipse cx="200" cy="200" rx="120" ry="150"/>
+  </g>
+  
+  <!-- Center meridian -->
+  <line x1="200" y1="50" x2="200" y2="350" stroke="#E6C862" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Location pins for markets -->
+  <g fill="#D4AF37">
+    <!-- Singapore -->
+    <circle cx="280" cy="220" r="5"/>
+    <path d="M 280,210 L 280,220 M 275,215 L 280,220 L 285,215" stroke="#D4AF37" stroke-width="2" fill="none"/>
+    
+    <!-- Europe -->
+    <circle cx="190" cy="140" r="5"/>
+    <path d="M 190,130 L 190,140 M 185,135 L 190,140 L 195,135" stroke="#D4AF37" stroke-width="2" fill="none"/>
+    
+    <!-- Russia -->
+    <circle cx="240" cy="120" r="5"/>
+    <path d="M 240,110 L 240,120 M 235,115 L 240,120 L 245,115" stroke="#D4AF37" stroke-width="2" fill="none"/>
+    
+    <!-- India -->
+    <circle cx="260" cy="210" r="5"/>
+    <path d="M 260,200 L 260,210 M 255,205 L 260,210 L 265,205" stroke="#D4AF37" stroke-width="2" fill="none"/>
+    
+    <!-- Malaysia -->
+    <circle cx="270" cy="230" r="5"/>
+    <path d="M 270,220 L 270,230 M 265,225 L 270,230 L 275,225" stroke="#D4AF37" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Trade routes -->
+  <g stroke="#E6C862" stroke-width="2" fill="none" opacity="0.4" stroke-dasharray="5,5">
+    <path d="M 190,140 Q 230,160 260,210"/>
+    <path d="M 260,210 Q 270,220 280,220"/>
+    <path d="M 240,120 Q 250,165 260,210"/>
+  </g>
+  
+  <!-- Shine effect -->
+  <circle cx="160" cy="160" r="40" fill="#FFFFFF" opacity="0.15"/>
+</svg>

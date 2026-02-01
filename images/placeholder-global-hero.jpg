@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 600">
+  <defs>
+    <linearGradient id="globalHeroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A2463;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E3A8A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="600" fill="url(#globalHeroGrad)"/>
+  <g opacity="0.3">
+    <circle cx="500" cy="250" r="80" fill="none" stroke="#D4AF37" stroke-width="3"/>
+    <circle cx="960" cy="300" r="100" fill="none" stroke="#E6C862" stroke-width="3"/>
+    <circle cx="1400" cy="270" r="75" fill="none" stroke="#D4AF37" stroke-width="3"/>
+    <line x1="500" y1="250" x2="960" y2="300" stroke="#E6C862" stroke-width="2" opacity="0.6"/>
+    <line x1="960" y1="300" x2="1400" y2="270" stroke="#D4AF37" stroke-width="2" opacity="0.6"/>
+  </g>
+  <text x="960" y="320" font-family="Inter, sans-serif" font-size="32" font-weight="300" fill="#FFFFFF" opacity="0.6" text-anchor="middle">
+    [Global Reach Hero - Replace with world map or global network photo]
+  </text>
+</svg>

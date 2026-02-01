@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250">
+  <defs>
+    <linearGradient id="custGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A2463;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#1E3A8A;stop-opacity:0.9" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="600" height="250" fill="url(#custGrad)"/>
+  
+  <!-- Custom solution puzzle pieces -->
+  <g opacity="0.4">
+    <path d="M 150,80 L 200,80 L 200,130 L 150,130 Z" fill="#D4AF37"/>
+    <path d="M 200,80 L 250,80 L 250,130 L 200,130 Z" fill="#E6C862"/>
+    <path d="M 250,80 L 300,80 L 300,130 L 250,130 Z" fill="#D4AF37"/>
+    <path d="M 300,80 L 350,80 L 350,130 L 300,130 Z" fill="#E6C862"/>
+  </g>
+  
+  <text x="300" y="220" font-family="Inter, sans-serif" font-size="16" fill="#FFFFFF" opacity="0.7" text-anchor="middle">
+    [Custom Solutions Photo - Tailored sourcing]
+  </text>
+</svg>

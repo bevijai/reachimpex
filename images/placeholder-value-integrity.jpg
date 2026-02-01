@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180">
+  <defs>
+    <linearGradient id="integGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E3A8A;stop-opacity:0.85" />
+      <stop offset="100%" style="stop-color:#0A2463;stop-opacity:0.85" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="180" fill="url(#integGrad)"/>
+  
+  <!-- Handshake -->
+  <g transform="translate(120, 50)">
+    <rect x="20" y="40" width="60" height="30" rx="5" fill="#D4AF37" opacity="0.5"/>
+    <rect x="80" y="40" width="60" height="30" rx="5" fill="#E6C862" opacity="0.5"/>
+    <rect x="70" y="35" width="20" height="40" fill="#D4AF37" opacity="0.6"/>
+  </g>
+  
+  <text x="200" y="165" font-family="Inter, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.6" text-anchor="middle">
+    [Integrity Value Photo]
+  </text>
+</svg>

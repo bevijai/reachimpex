@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180">
+  <defs>
+    <linearGradient id="custGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A2463;stop-opacity:0.85" />
+      <stop offset="100%" style="stop-color:#1E3A8A;stop-opacity:0.85" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="180" fill="url(#custGrad)"/>
+  
+  <!-- People/customer focus -->
+  <g opacity="0.5">
+    <circle cx="150" cy="70" r="20" fill="#D4AF37"/>
+    <path d="M 120,95 Q 150,90 180,95 L 180,120 L 120,120 Z" fill="#E6C862"/>
+    
+    <circle cx="220" cy="70" r="20" fill="#E6C862"/>
+    <path d="M 190,95 Q 220,90 250,95 L 250,120 L 190,120 Z" fill="#D4AF37"/>
+  </g>
+  
+  <text x="200" y="165" font-family="Inter, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.6" text-anchor="middle">
+    [Customer Focus Photo]
+  </text>
+</svg>

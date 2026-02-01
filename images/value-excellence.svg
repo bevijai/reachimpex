@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Trophy Base -->
+  <rect x="70" y="160" width="60" height="8" rx="4" fill="#0A2463"/>
+  <rect x="85" y="145" width="30" height="20" rx="3" fill="#1E3A8A"/>
+  
+  <!-- Trophy Cup -->
+  <path d="M60 80 L60 100 Q60 120 80 125 L120 125 Q140 120 140 100 L140 80 Z" fill="#D4AF37"/>
+  <ellipse cx="100" cy="80" rx="40" ry="12" fill="#E6C862"/>
+  
+  <!-- Trophy Handles -->
+  <path d="M55 85 Q45 85 45 95 Q45 105 55 105" stroke="#D4AF37" stroke-width="6" fill="none"/>
+  <path d="M145 85 Q155 85 155 95 Q155 105 145 105" stroke="#D4AF37" stroke-width="6" fill="none"/>
+  
+  <!-- Star on Cup -->
+  <path d="M100 95 L103 103 L112 103 L105 109 L108 117 L100 112 L92 117 L95 109 L88 103 L97 103 Z" fill="#0A2463"/>
+  
+  <!-- Decorative Lines -->
+  <line x1="70" y1="115" x2="130" y2="115" stroke="#E6C862" stroke-width="2"/>
+  
+  <!-- Shine Effect -->
+  <circle cx="85" cy="90" r="4" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="90" cy="85" r="2" fill="#FFFFFF" opacity="0.4"/>
+</svg>
